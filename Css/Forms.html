@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forms</title>
+</head>
+<body>
+    <form>
+        <h1>Hello World</h1>
+        <h2>This is forms</h2>
+        <label for="name">Name</label>
+        <input id="name" type="text" name="Name" placeholder="Enter your name" pattern="[A-Za-z]{4,}">
+        <br><br>
+        <label for="pho">Phone_number</label>
+        <input id="pho" type="tel" name="Number" placeholder="Enter your number" pattern="[0-9]{10}">
+        <br><br>
+        <label for="EM">Email</label>
+        <input id="EM" type="email" name="Email" placeholder="Enter your email here" pattern="[a-zA-Z0-9]+@[a-z]+\.[a-z]{2,}">
+        <br><br>
+        <label for="password">Password</label>
+        <input id="password" type="password" name="Password" placeholder="Enter your password here">
+        <br><br>
+        <label for="city">City</label>
+        <input id="city" name="City" type="text" placeholder="Enter your city" pattern="$city">
+        <p>Select your gender</p>
+        <label for="Male">Male</label>
+        <input id="Male" type="radio" name="Gender" value="Male">
+        <label for="Female">Female</label>
+        <input id="Female" type="radio" name="Gender" value="Female">
+        <h3>Select your hobbies</h3>
+        <label for="writing">Writing</label>
+        <input id="writing" type="checkbox" name="writing">
+        <br>
+        <label for="Dancing">Dancing</label>
+        <input id="Dancing" type="checkbox" name="Dance">
+        <br>
+        <label for="playing">Playing games</label>
+        <input id="playing" type="checkbox" name="Play">
+        <br>
+        <label for="reading">Reading Books</label>
+        <input id="reading" type="checkbox" name="Reading">
+        <br>
+        <button type="reset">Reset</button>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
